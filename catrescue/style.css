@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+    background-color: honeydew;
+    font-family: Roboto, sans-serif;
+    margin: 20px;
+}
+
+header {
+    text-align: left;
+    background-color:lightpink;
+    padding: 10px;
+}
+nav {background-color: gainsboro;
+    text-align: left;
+padding: 5px;
+border-bottom: 1px;
+}
+nav ul { padding: 0;
+color:deeppink; }
+nav li{
+    color: darkmagenta;
+}
+a{ color:hotpink}
+a:hover {
+    color:blueviolet
+}
+h1 {color: hotpink;
+    text-align: center;}
+
+h2{
+    color:mediumorchid
+}
+main{ padding: 10px;
+}
+p {font-size: 16px;}
+img{width:250px;
+max-width: 100%;
+border: 1px solid #802c4c}
+
+footer {
+    text-align:center;
+    background-color: lightpink;
+    border-top: 1px solid #802c4c
+    padding: 10px;
+}
