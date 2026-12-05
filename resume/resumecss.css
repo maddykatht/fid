@@ -1,0 +1,44 @@
+ @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+ 
+ body {
+            background-color: rgb(255, 218, 230);
+            font-family: sans-serif;
+            margin: 30px;
+ }
+
+{header
+        text-align: center;}
+
+h1 {
+            color: rgb(148, 67, 92);
+            text-align: center;
+        }
+
+ h2 {
+            color: rgb(148, 67, 92);
+        }
+
+ h3 {
+            color: rgb(148, 67, 92);
+        }
+
+ p {
+            font-size: 16px;
+        }
+
+ nav {
+    margin-top: 20px;
+}
+
+li {
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+a {
+    color:hotpink
+}
+a:hover {
+    color: darkmagenta;
+}
